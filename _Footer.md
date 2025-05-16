@@ -31,4 +31,4 @@ The Spring Boot framework streamlines development and accelerates deployment by 
 
 A layered architecture works exceptionally well with Spring Boot, as it aligns with the framework’s emphasis on separation of concerns. This structure divides the application into well-defined layers such as controllers, services, repositories, and models—each handling a specific role. By leveraging Spring Boot's strengths in dependency injection and auto-configuration, a layered approach encourages cleaner, more organized code. Additionally, this architecture supports scalability and testability, as each layer can be independently developed, tested, and optimized. This modular setup is especially advantageous for projects where different teams might work on various parts of the application, ensuring streamlined collaboration and ease of maintenance.
 
-![ee](https://drive.google.com/file/d/1uZR0FzuwjmO49c1fxWfwud2Ycu-lJTX7/view?usp=sharing)
+![e](https://drive.google.com/uc?export=view&id=1uZR0FzuwjmO49c1fxWfwud2Ycu-lJTX7)
