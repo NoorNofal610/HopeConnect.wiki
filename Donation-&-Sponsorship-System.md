@@ -165,6 +165,13 @@ This class handles all HTTP requests related to Donations and acts as a bridge b
 # Sponsorships
 Manages direct child sponsorship programs linking donors to specific orphans.
 
+## SponsorshipStatus Enum
+> * **ACTIVE**- The sponsorship is currently active and ongoing.
+> * **COMPLETED**- The sponsorship has successfully reached its end date.
+> * **CANCELLED**- The sponsorship was terminated before completion.
+> * **PENDING**- The sponsorship is awaiting approval or activation.
+> * **SUSPENDED**- The sponsorship is temporarily paused.
+
 ## Attributes
 * **sponsorship_id (PK)**: Unique identifier for each sponsorship.
 * **donor_id (FK)**: Reference to the donor providing the sponsorship.
