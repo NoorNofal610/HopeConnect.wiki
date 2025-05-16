@@ -29,37 +29,37 @@ This class handles all HTTP requests related to Donors and acts as a bridge betw
 
 **Description**: Returns a list of all donors.
 
-**2.Get Donor by ID  **
+**2.Get Donor by ID**
 
 **Endpoint**: `GET /api/donors/{id} ` 
 
 **Description**: Returns a single donor by ID.
 
-**3.Search Donors by Name  **
+**3.Search Donors by Name**
 
 **Endpoint**: `GET /api/donors/by-name/{name} ` 
 
 **Description**: Searches for donors by name (case-insensitive).
 
-**4.Search Donors by Address  **
+**4.Search Donors by Address**
 
 **Endpoint**: `GET /api/donors/by-address/{address}`  
 
 **Description**: Searches for donors by address (case-insensitive).
 
-**5.Create Donor  **
+**5.Create Donor**
 
 **Endpoint**: `POST /api/donors`  
 
 **Description**: Creates a new donor.
 
-**6.Delete Donor by ID  **
+**6.Delete Donor by ID**
 
 **Endpoint**: `DELETE /api/donors/delete/{id`}  
 
 **Description**: Deletes a donor by ID, with error handling.
 
-**7.Update Donor by ID  **
+**7.Update Donor by ID**
 
 **Endpoint**: `PUT /api/donors/update/{id}`  
 
@@ -94,67 +94,67 @@ Tracks all monetary and physical donations made through the platform.
 ## DonationController
 This class handles all HTTP requests related to Donations and acts as a bridge between the frontend and the DonationService. It uses the @RestController annotation to expose endpoints for creating, reading, updating, and deleting donation data.
 ### Donation Endpoints
-**1.Create Donation  **
+**1.Create Donation**
 
 **Endpoint**: `POST /api/donations ` 
 
 **Description**: Creates a new donation.
 
-**2.Get All Donations  **
+**2.Get All Donations**
 
 **Endpoint**: `GET /api/donations`  
 
 **Description**: Returns a list of all donations.
 
-**3.Get Donation by ID  **
+**3.Get Donation by ID**
 
 **Endpoint**: `GET /api/donations/{id}`  
 
 **Description**: Returns a single donation by ID.
 
-**4.Get Donations by Donor ID  **
+**4.Get Donations by Donor ID**
 
 **Endpoint**: `GET /api/donations/donor-id/{donorId}`  
 
 **Description**: Returns donations by donor ID.
 
-**5.Get Donations by Orphanage ID  **
+**5.Get Donations by Orphanage ID**
 
 **Endpoint**: `GET /api/donations/orphanage-id/{orphanageId}`  
 
 **Description**: Returns donations by orphanage ID.
 
-**6.Get Donations by Category  **
+**6.Get Donations by Category**
 
 **Endpoint**: `GET /api/donations/category/{category} ` 
 
 **Description**: Returns donations by category.
 
-**7.Get Donations by Status  **
+**7.Get Donations by Status**
 
 **Endpoint**: `GET /api/donations/status/{status}`  
 
 **Description**: Returns donations by status.
 
-**8.Get Donations by Amount Range  **
+**8.Get Donations by Amount Range**
 
 **Endpoint**: `GET /api/donations/amount`  
 
 **Description**: Returns donations within a specified amount range.
 
-**9.Get Donations by Date Range  **
+**9.Get Donations by Date Range**
 
 **Endpoint**: `GET /api/donations/date-range`  
 
 **Description**: Returns donations within a specified date range.
 
-**10.Update Donation  **
+**10.Update Donation**
 
 **Endpoint**: `PUT /api/donations/update/{id} ` 
 
 **Description**: Updates a donation’s information by ID.
 
-**11.Delete Donation  **
+**11.Delete Donation**
 
 **Endpoint**: `DELETE /api/donations/delete/{id} ` 
 
@@ -195,43 +195,43 @@ Manages direct child sponsorship programs linking donors to specific orphans.
 This class handles all HTTP requests related to Sponsorships and acts as a bridge between the frontend and the SponsorshipService. It uses the @RestController annotation to expose endpoints for creating, reading, updating, and deleting sponsorship data.
 
 ### Sponsorship Endpoints
-**1.Create Sponsorship  **
+**1.Create Sponsorship**
 
 **Endpoint**: `POST /api/sponsorships`  
 
 **Description**: Creates a new sponsorship.
 
-**2.Get Sponsorships by Donor ID  **
+**2.Get Sponsorships by Donor ID**
 
 **Endpoint**: `GET /api/sponsorships/donor/{donorId} ` 
 
 **Description**: Returns all sponsorships for a specific donor.
 
-**3.Get Sponsorships by Orphan ID  **
+**3.Get Sponsorships by Orphan ID**
 
 **Endpoint**: `GET /api/sponsorships/orphan/{orphanId}`  
 
 **Description**: Returns all sponsorships for a specific orphan.
 
-**4.Get Active Sponsorships  **
+**4.Get Active Sponsorships**
 
 **Endpoint**: `GET /api/sponsorships/active`  
 
 **Description**: Returns all active sponsorships.
 
-**5.Update Sponsorship Status  **
+**5.Update Sponsorship Status**
 
 **Endpoint**: `PATCH /api/sponsorships/{sponsorshipId}/status ` 
 
 **Description**: Updates the status of a sponsorship.
 
-**6.Get Sponsorships Between Dates  **
+**6.Get Sponsorships Between Dates**
 
 **Endpoint**: `GET /api/sponsorships/between-dates`  
 
 **Description**: Returns sponsorships within a specific date range.
 
-**7.Delete Sponsorship  **
+**7.Delete Sponsorship**
 
 **Endpoint**: `DELETE /api/sponsorships/{sponsorshipId}`  
 
