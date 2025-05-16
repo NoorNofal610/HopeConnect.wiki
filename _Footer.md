@@ -1,0 +1,2 @@
+Overview
+HopeConnect is a backend API designed to facilitate donations, sponsorships, and support services for orphaned children in Gaza. The platform connects donors, sponsors, and volunteers with orphanages and children in need, ensuring transparency and efficiency in resource management.
