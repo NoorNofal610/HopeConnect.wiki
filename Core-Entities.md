@@ -1,6 +1,6 @@
 # Orphans & Orphanages
 HopeConnect’s Orphans & Orphanages module is the heart of the platform, ensuring that orphaned children in Gaza receive proper care, support, and sponsorship while maintaining transparency for donors and volunteers.
-## 1. Orphans Table
+##  Orphans Table
 Stores detailed profiles of orphaned children to facilitate sponsorships, medical aid, and educational support.
 ### Key Fields:
 * orphan_id (PK): Unique identifier for each child.
