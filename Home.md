@@ -129,7 +129,8 @@ The API is fully that tested by Postman. You can access the API  by navigating t
 
 # UML Diagram
 
-![Urml](https://drive.google.com/file/d/1_gAjSoBz743dwVmIpMRmhHMkmjzruGJZ/view?usp=sharing)
+![Urml](https://drive.google.com/uc?export=download&id=1_gAjSoBz743dwVmIpMRmhHMkmjzruGJZ
+)
 
 
 
