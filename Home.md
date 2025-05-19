@@ -123,9 +123,13 @@ Sets the directory for storing uploaded files (e.g., orphan profiles).
 * server.error.include-message=always
  Displays detailed error messages in responses (disable in production for security).
 
-# API Documentation
+# List Of  API 
 
-The API is fully documented using Postman. You can access the API documentation by navigating to [API documentation](https://www.postman.com/blue-resonance-997013/workspace/advance-software/collection/43341860-7927cbaa-2b93-4e5d-9958-78755f8eeb29?action=share&creator=43341860) once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
+The API is fully that tested by Postman. You can access the API  by navigating to [API THAT TESTED ON POST MAN ](https://www.postman.com/blue-resonance-997013/workspace/advance-software/collection/43341860-7927cbaa-2b93-4e5d-9958-78755f8eeb29?action=share&creator=43341860) once the backend is running. 
+
+# UML Diagram
+
+![Urml](https://drive.google.com/file/d/1_gAjSoBz743dwVmIpMRmhHMkmjzruGJZ/view?usp=sharing)
 
 
 
