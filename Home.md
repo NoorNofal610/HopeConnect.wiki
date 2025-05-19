@@ -28,7 +28,7 @@ The  HopeConnect project follows a modular architecture, ensuring scalability an
 
 * Backend: Built using Spring Boot, the backend exposes a RESTful API to manage the data and business logic.
 * Database: MYSQL is used to store the application data, it serves as the primary database for storing user and all information the I needed on my project .
-* External APIs: Integration with external APIs to provide additional data, such as weather information and soil analysis.
+* External APIs: Integration with external APIs to provide additional data, such as weather information.
 
 ##  Why SpringBoot?
 The Spring Boot framework streamlines development and accelerates deployment by minimizing setup time and reducing configuration overhead. Its auto-configuration feature automatically adjusts settings based on dependencies, which eliminates much of the repetitive setup work typical of Spring applications. This allows developers to focus on building application features rather than managing configuration details. With built-in support for embedded servers, Spring Boot simplifies both testing and deployment, enabling the application to run anywhere without additional server setup. Furthermore, Spring Boot integrates seamlessly with a broad array of Spring libraries, offering essential tools for security, data management, messaging, and more, making it an ideal choice for creating scalable, secure, and maintainable applications.
