@@ -24,7 +24,7 @@ HopeConnect is a backend API designed to facilitate donations, sponsorships, and
 
 ##  Project Architecture
 
-The RentItOut project follows a modular architecture, ensuring scalability and maintainability. The main components include:
+The  HopeConnect project follows a modular architecture, ensuring scalability and maintainability. The main components include:
 
 * Backend: Built using Spring Boot, the backend exposes a RESTful API to manage the data and business logic.
 * Database: MYSQL is used to store the application data, it serves as the primary database for storing user and rental information.
