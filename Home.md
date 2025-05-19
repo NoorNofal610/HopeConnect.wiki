@@ -37,10 +37,14 @@ A layered architecture works exceptionally well with Spring Boot, as it aligns w
 
 ![e](https://drive.google.com/uc?export=view&id=1uZR0FzuwjmO49c1fxWfwud2Ycu-lJTX7)
 ### Root Directory:
-pom.xml: The Maven Project Object Model file, which includes project dependencies, plugins, and build configurations.
-.gitignore: Specifies files and directories that should be ignored by Git.
-HELP.md: A documentation file providing guidance or instructions for the project.
-.mvn, mvnw, mvnw.cmd: Files associated with the Maven wrapper for project configuration and build execution.
+pom.xml: The Maven Project Object Model file, which includes project dependencies, plugins, and build configurations.  
+
+.gitignore: Specifies files and directories that should be ignored by Git.  
+
+HELP.md: A documentation file providing guidance or instructions for the project.  
+
+.mvn, mvnw, mvnw.cmd: Files associated with the Maven wrapper for project configuration and build execution.  
+
 .vscode: Directory containing VS Code-specific configuration files.  
 
 src/main/java/com/example/hopeconnectt:
